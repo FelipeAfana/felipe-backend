@@ -215,6 +215,7 @@
     <div class="container">
         <h1>FORMULARIO</h1>
         <form id="contactForm">
+            <from action="{{('contacto.store')}}"  method"GET" id=contactForm>
             <div class="form-group">
                 <label for="nombre">Nombre</label>
                 <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre completo" required>
