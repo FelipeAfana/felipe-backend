@@ -61,6 +61,15 @@ Route::get('/', function () {
     ];
 
     echo $listaProducto["Camisas"]["producto"];
+
+    echo"************BUCLES**********<br>";
+
+    for ($i =0; $i<count ($listas);$i++){
+        echo $listas[$i] . "<br>";
+    }
+    foreach ($listaProducto as $producto){
+        echo $producto["producto"] . "-" . $producto["precio"] . "<br>";
+    }
 });
 
 function printUser($name, $age){
