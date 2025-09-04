@@ -29,7 +29,21 @@ Route::get('/', function () {
         $mensaje="Eres adulto mayor<br>";
     }
     
-    $mensaje .=" ".($isLogin? "Ya esta logiado": "no esta logeado");
+    $mensaje .=" ".($isLogin? "Ya esta logiado<br>": "no esta logeado<br>");
     echo $mensaje;
     
+    echo printUser($name,$age);
+
+    printUserWithCallBack(name:$name, age:$age, callable:function(){
+        echo "Esta es una funcion callback<br>";
+    });
 });
+
+function printUser($name, $age){
+    return "El nombre del usuarios es $name y su edad es $age <br>";
+}
+
+function printUserWithCallBack(string $name, int $age, callable $callable){
+    echo "soy $name y tengo $age <br>";
+    $callable();
+}
